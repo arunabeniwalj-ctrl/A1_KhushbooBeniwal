@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delish Bites — Restaurant</title>
+
+  <!-- Bootstrap CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* Simple custom styles to keep things beginner-friendly */
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: #fffaf0;
+      color: #222;
+    }
+
+    .hero {
+      background: linear-gradient(90deg, rgba(255,183,77,0.1), rgba(255, 215, 130,0.06));
+      padding: 60px 0;
+    }
+
+    .brand {
+      font-weight: 700;
+      color: #d35400;
+      letter-spacing: 0.4px;
+    }
+
+    .nav-link {
+      color: #333 !important;
+    }
+
+    .menu-card img {
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .section-heading {
+      margin-bottom: 1rem;
+      margin-top: 1rem;
+    }
+
+    footer {
+      background: #222;
+      color: #ddd;
+      padding: 20px 0;
+      margin-top: 40px;
+    }
+
+    .rating-star {
+      color: #ffb400;
+      margin-right: 3px;
+    }
+
+    /* small screens: reduce hero padding */
+    @media (max-width: 576px) {
+      .hero { padding: 30px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand brand" href="#">Delish Bites</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarsMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#feedback">Feedback</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reservation">Reservation</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-7">
+          <h1 class="display-5">Welcome to <span class="brand">Delish Bites</span></h1>
+          <p class="lead">Fresh ingredients, crafted flavors. Explore our menu, reserve a table, or order for delivery.</p>
+          <p>
+            <a class="btn btn-primary me-2" href="#menu">View Menu</a>
+            <a class="btn btn-outline-primary" href="#reservation">Reserve a Table</a>
+          </p>
+        </div>
+        <div class="col-md-5 text-center">
+          <img src="https://imgs.search.brave.com/Gt9Pp704ctGVHCr43Q7iyK6rvKZURC5ey8cA7hvDWAE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/ZGlzY292ZXJsb3Nh/bmdlbGVzLmNvbS9z/aXRlcy9kZWZhdWx0/L2ZpbGVzL3N0eWxl/cy9tYXhfMTkyMHgx/OTIwX2tyYWtlbi9w/dWJsaWMvaW1hZ2Vz/LzIwMjMtMDkvQ2Fy/cmVyYSUyMENhZmUu/anBnLndlYnA_aXRv/az10SmF5NDBGNCZ3/aWR0aD0xOTIwJmZp/dD1ib3VuZCZxdWFs/aXR5PTcyJmF1dG89/d2VicA" alt="food" class="img-fluid rounded shadow-sm" style="max-height: 260px; object-fit: cover;">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MENU -->
+  <section id="menu" class="container py-5">
+    <h2 class="section-heading">Our Menu</h2>
+    <p class="text-muted">Click any item to see a short description. Menu is grouped by category for easy browsing.</p>
+
+    <!-- Appetisers -->
+    <h4 class="mt-4">Appetisers</h4>
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="card menu-card">
+          <img src="https://imgs.search.brave.com/wpR8dmpu16qaQgj8w2dIn8XMua3ee2S5Hm2T9OOxfM4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hbml0/YWxpYW5pbm15a2l0/Y2hlbi5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMTYvMDUv/dG9tYXRvLWJydXNj/aGV0dGEtcGljLTEt/b2YtMS5qcGc" class="card-img-top" alt="bruschetta">
+          <div class="card-body">
+            <h5 class="card-title">Tomato Bruschetta <small class="text-muted">— ₹150</small></h5>
+            <p class="card-text">Toasted bread topped with fresh tomatoes, basil, and a drizzle of olive oil.</p>
+            <button class="btn btn-sm btn-outline-secondary" onclick="showItemDetails('Tomato Bruschetta','Fresh tomato, basil, garlic on toasted bread. Perfect starter!')">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card menu-card">
+          <img src="https://imgs.search.brave.com/Ob6HilfLiX28p4d75W6IBTC5zqxrmqGJIH4X3HlYIwI/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy90/aHVtYi84Lzg3L05h/Y2hvcy1jaGVlc2Uu/anBnLzUxMnB4LU5h/Y2hvcy1jaGVlc2Uu/anBn" class="card-img-top" alt="nachos">
+          <div class="card-body">
+            <h5 class="card-title">Loaded Nachos <small class="text-muted">— ₹220</small></h5>
+            <p class="card-text">Crispy nachos with cheese, salsa, jalapeños and sour cream.</p>
+            <button class="btn btn-sm btn-outline-secondary" onclick="showItemDetails('Loaded Nachos','Crispy chips smothered in cheese and spicy salsa.')">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Course -->
+      <div class="col-12 mt-3">
+        <h4>Main Course</h4>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card menu-card">
+          <img src="https://imgs.search.brave.com/i_nETwT8sUD4wa926jb8DkbQrfok6e6DFnKytA_9PoM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/c2h1dHRlcnN0b2Nr/LmNvbS9pbWFnZS1w/aG90by9hbGZyZWRv/LXBhc3RhLWRpbm5l/ci1jcmVhbXktd2hp/dGUtMjYwbnctMTc5/NTQ5NTgwMS5qcGc" class="card-img-top" alt="pasta">
+          <div class="card-body">
+            <h5 class="card-title">Creamy Alfredo Pasta <small class="text-muted">— ₹350</small></h5>
+            <p class="card-text">Fettuccine tossed in a creamy garlic-parmesan sauce with herbs.</p>
+            <button class="btn btn-sm btn-outline-secondary" onclick="showItemDetails('Creamy Alfredo Pasta','Rich alfredo sauce with parmesan & herbs.')">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card menu-card">
+          <img src="https://imgs.search.brave.com/BfDyimZTu1DAEo5DhTXSFRTdmiggoh4E4CuinjSBGAE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/YXBhcnRtZW50dGhl/cmFweS5pbmZvL2lt/YWdlL3VwbG9hZC9m/X2F1dG8scV9hdXRv/OmVjbyx3XzczMC9r/L1Bob3RvL1JlY2lw/ZXMvMjAyNC0wNi1n/cmlsbGVkLXN0ZWFr/L2dyaWxsZWQtc3Rl/YWstMDEzM18x" class="card-img-top" alt="steak">
+          <div class="card-body">
+            <h5 class="card-title">Grilled Steak <small class="text-muted">— ₹650</small></h5>
+            <p class="card-text">Seared to perfection, served with seasonal veggies and mash.</p>
+            <button class="btn btn-sm btn-outline-secondary" onclick="showItemDetails('Grilled Steak','Juicy steak served with mashed potatoes and vegetables.')">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <div class="col-12 mt-3">
+        <h4>Desserts</h4>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card menu-card">
+          <img src="https://imgs.search.brave.com/6d5kujNJzNx9hbLjrzus078P1lgTb-ENuZ2sHR-apRs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/c2ltcGx5cmVjaXBl/cy5jb20vdGhtYi9F/blJ0OXdndk5BNkFk/VWloUWJIV3JaUEhQ/dEU9LzE1MDB4MC9m/aWx0ZXJzOm5vX3Vw/c2NhbGUoKTptYXhf/Ynl0ZXMoMTUwMDAw/KTpzdHJpcF9pY2Mo/KS9TaW1wbHktUmVj/aXBlcy1QZXJmZWN0/LUNoZWVzZWNha2Ut/TUVUSE9ELTE0LWU3/NTRiNmUwMzcyNDQ3/YThhMjFjOGFjNmJi/YWYxZmVmLmpwZw" class="card-img-top" alt="cheesecake">
+          <div class="card-body">
+            <h5 class="card-title">Classic Cheesecake <small class="text-muted">— ₹200</small></h5>
+            <p class="card-text">Creamy and smooth, topped with berry compote.</p>
+            <button class="btn btn-sm btn-outline-secondary" onclick="showItemDetails('Classic Cheesecake','Rich cheesecake with berry topping.')">Details</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-5 bg-white">
+    <div class="container">
+      <h2 class="section-heading">Services</h2>
+      <p class="text-muted">We offer a number of ways to enjoy Delish Bites.</p>
+
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Reservations</h5>
+              <p class="card-text">Reserve a table quickly using our reservation form. Walk-ins are welcome too.</p>
+              <a class="btn btn-sm btn-outline-primary" href="#reservation">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Delivery</h5>
+              <p class="card-text">Home delivery available across the city. We partner with multiple delivery services for fast service.</p>
+              <button class="btn btn-sm btn-outline-primary" onclick="alert('Delivery available via partner apps — coming soon on this demo!')">How to order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Private Events</h5>
+              <p class="card-text">Host private dinners or small parties in our event space. Contact us for custom menus and quotes.</p>
+              <button class="btn btn-sm btn-outline-primary" onclick="alert('Contact us at events@delishbites.example (demo)')">Contact</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEEDBACK -->
+  <section id="feedback" class="container py-5">
+    <h2 class="section-heading">Feedback</h2>
+    <p class="text-muted">Your feedback helps us improve. Please share your experience.</p>
+
+    <div class="row">
+      <div class="col-md-6">
+        <form id="feedbackForm" novalidate>
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input id="fbName" type="text" class="form-control" required placeholder="Your name">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input id="fbEmail" type="email" class="form-control" required placeholder="you@example.com">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Rating</label>
+            <select id="fbRating" class="form-select">
+              <option value="5">★★★★★ (5)</option>
+              <option value="4">★★★★ (4)</option>
+              <option value="3">★★★ (3)</option>
+              <option value="2">★★ (2)</option>
+              <option value="1">★ (1)</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea id="fbMessage" rows="4" class="form-control" placeholder="Tell us about your experience..."></textarea>
+          </div>
+          <button type="button" class="btn btn-primary" onclick="submitFeedback()">Submit Feedback</button>
+        </form>
+
+        <div id="feedbackAlert" class="mt-3"></div>
+      </div>
+
+      <div class="col-md-6">
+        <h5>Recent feedback (session)</h5>
+        <ul id="feedbackList" class="list-group">
+          <!-- feedback items appended here -->
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVATION -->
+  <section id="reservation" class="py-5 bg-white">
+    <div class="container">
+      <h2 class="section-heading">Reservation</h2>
+      <p class="text-muted">Reserve a table. We will confirm your reservation via email (demo).</p>
+
+      <div class="row">
+        <div class="col-md-6">
+          <form id="reservationForm" novalidate>
+            <div class="mb-3">
+              <label class="form-label">Name</label>
+              <input id="resName" type="text" class="form-control" placeholder="Full name" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input id="resEmail" type="email" class="form-control" placeholder="you@example.com" required>
+            </div>
+
+            <div class="row g-2">
+              <div class="col-6 mb-3">
+                <label class="form-label">Date</label>
+                <input id="resDate" type="date" class="form-control" required>
+              </div>
+
+              <div class="col-6 mb-3">
+                <label class="form-label">Time</label>
+                <input id="resTime" type="time" class="form-control" required>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Guests</label>
+              <input id="resGuests" type="number" class="form-control" min="1" max="20" value="2" required>
+            </div>
+
+            <button type="button" class="btn btn-success" onclick="submitReservation()">Reserve</button>
+          </form>
+
+          <div id="reservationAlert" class="mt-3"></div>
+        </div>
+
+        <div class="col-md-6">
+          <h5>Reservation policy</h5>
+          <p class="text-muted">Reservations are held for 15 minutes. For large parties, please contact us directly.</p>
+          <ul>
+            <li>Free cancellation up to 2 hours before.</li>
+            <li>We accommodate dietary preferences on request.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container text-center">
+      <div class="row">
+        <div class="col-md-6">
+          <h5 class="brand">Delish Bites</h5>
+          <p class="small">123 Tasty Lane, Food City — +91 12345 67890</p>
+        </div>
+        <div class="col-md-6">
+          <p class="small">Follow us:
+            <a href="#" class="text-decoration-none ms-2">Instagram</a> |
+            <a href="#" class="text-decoration-none ms-2">Facebook</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="small">© <span id="year"></span> Delish Bites</div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle (popper + bootstrap) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Simple JavaScript to handle interaction (beginner-friendly) -->
+  <script>
+    // Show current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple function to show a small info modal-like alert for item details
+    function showItemDetails(title, desc) {
+      // very beginner-friendly alert (replace with modal later if desired)
+      alert(title + "\\n\\n" + desc);
+    }
+
+    // -----------------------
+    // FEEDBACK: Save in session (not server) and show brief confirmation
+    // -----------------------
+    function submitFeedback() {
+      const name = document.getElementById('fbName').value.trim();
+      const email = document.getElementById('fbEmail').value.trim();
+      const rating = document.getElementById('fbRating').value;
+      const message = document.getElementById('fbMessage').value.trim();
+      const feedbackAlert = document.getElementById('feedbackAlert');
+
+      // simple validation
+      if (name === '' || email === '') {
+        feedbackAlert.innerHTML = '<div class="alert alert-warning">Please enter your name and email.</div>';
+        return;
+      }
+
+      // create feedback item and append to list
+      const list = document.getElementById('feedbackList');
+      const li = document.createElement('li');
+      li.className = 'list-group-item';
+      li.innerHTML = '<strong>' + name + '</strong> <span class="text-muted">(' + rating + '★)</span><br>' +
+                     '<small>' + (message || 'No message') + '</small>';
+      list.insertBefore(li, list.firstChild);
+
+      feedbackAlert.innerHTML = '<div class="alert alert-success">Thanks for your feedback, ' + name + '!</div>';
+
+      // clear form
+      document.getElementById('feedbackForm').reset();
+
+      // clear alert after 3 seconds (simple UX)
+      setTimeout(() => feedbackAlert.innerHTML = '', 3000);
+    }
+
+    // -----------------------
+    // RESERVATION: Basic check + confirmation message
+    // -----------------------
+    function submitReservation() {
+      const name = document.getElementById('resName').value.trim();
+      const email = document.getElementById('resEmail').value.trim();
+      const date = document.getElementById('resDate').value;
+      const time = document.getElementById('resTime').value;
+      const guests = document.getElementById('resGuests').value;
+      const alertBox = document.getElementById('reservationAlert');
+
+      // simple validation with if-else
+      if (name === '' || email === '' || date === '' || time === '') {
+        alertBox.innerHTML = '<div class="alert alert-danger">Please fill in all required fields (name, email, date, time).</div>';
+        return;
+      }
+
+      // check date is today or later (basic check)
+      const selectedDate = new Date(date + 'T' + (time || '00:00'));
+      const now = new Date();
+      // set today's time to 00:00 for comparing date only
+      const todayOnly = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      if (selectedDate < todayOnly) {
+        alertBox.innerHTML = '<div class="alert alert-warning">Please choose today or a future date.</div>';
+        return;
+      }
+
+      // success confirmation (demo: no backend)
+      alertBox.innerHTML = '<div class="alert alert-success">Thanks ' + name + '! Your table for ' + guests + ' on ' + date + ' at ' + time + ' is requested. We will email confirmation to ' + email + '.</div>';
+
+      // clear form (optional)
+      document.getElementById('reservationForm').reset();
+
+      // clear after a while
+      setTimeout(() => alertBox.innerHTML = '', 7000);
+    }
+
+    // Small accessibility: smooth scroll when clicking nav links (native behavior + small script)
+    document.querySelectorAll('a.nav-link').forEach(link => {
+      link.addEventListener('click', function(e) {
+        // default anchor behavior handles jump; we can smooth-scroll
+        const href = this.getAttribute('href');
+        if (href && href.startsWith('#')) {
+          e.preventDefault();
+          const target = document.querySelector(href);
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
